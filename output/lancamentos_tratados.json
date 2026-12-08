@@ -1,0 +1,94 @@
+[
+  {
+    "nome": "Breno Tavares",
+    "email": "breno.tavares@example.com",
+    "problemas": []
+  },
+  {
+    "nome": "Lorena Couto",
+    "email": "lorena.couto@example.com",
+    "problemas": []
+  },
+  {
+    "nome": "Carla Dias Furtado",
+    "email": null,
+    "problemas": [
+      "E-mail ausente"
+    ]
+  },
+  {
+    "nome": "Otávio Sampaio",
+    "email": "otavio.sampaio@example.com",
+    "problemas": []
+  },
+  {
+    "nome": "Murilo Antunes",
+    "email": "murilo.antunes@example.com",
+    "problemas": []
+  },
+  {
+    "nome": "Tomás Lacerda",
+    "email": "tomas.lacerda@example.com",
+    "problemas": []
+  },
+  {
+    "nome": "Breno Tavares",
+    "email": "breno.tavares@example.com",
+    "problemas": []
+  },
+  {
+    "nome": "Lorena Couto",
+    "email": "lorena.couto@example.com",
+    "problemas": []
+  },
+  {
+    "nome": "Carla Dias Furtado",
+    "email": "carla.furtado@example.com",
+    "problemas": []
+  },
+  {
+    "nome": "Olívia Nunes",
+    "email": "olivia.nunes@example.com",
+    "problemas": []
+  },
+  {
+    "nome": "Olívia Nunes",
+    "email": "olivia.nunes@example.com",
+    "problemas": []
+  },
+  {
+    "nome": "Heitor Valadares",
+    "email": "heitor.valadares@example.com",
+    "problemas": []
+  },
+  {
+    "nome": "Isadora Valadares",
+    "email": "isadora.valadares@example.com",
+    "problemas": []
+  },
+  {
+    "nome": "Otávio Sampaio",
+    "email": "otavio.sampaio@example.com",
+    "problemas": []
+  },
+  {
+    "nome": "Renan Bastos",
+    "email": "renan.bastos@example.com",
+    "problemas": []
+  },
+  {
+    "nome": "Renan Bastos",
+    "email": "renan.bastos@example.com",
+    "problemas": []
+  },
+  {
+    "nome": "Tomás Lacerda",
+    "email": "tomas.lacerda@example.com",
+    "problemas": []
+  },
+  {
+    "nome": "Otávio Sampaio",
+    "email": "otavio.sampaio@example.com",
+    "problemas": []
+  }
+]

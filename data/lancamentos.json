@@ -1,0 +1,183 @@
+[
+  {
+    "nome": "Breno Tavares",
+    "email": "Breno.Tavares@example.com",
+    "valor": "R$ 499,00",
+    "data": "05/09/2026",
+    "produto": "curso avancado",
+    "formaPagamento": "boleto 2/3",
+    "vendedora": "marta",
+    "parcelas": "3"
+  },
+  {
+    "nome": "Lorena Couto",
+    "email": "lorena.couto@example.com",
+    "valor": "R$ 144,39",
+    "data": "05/09/20026",
+    "produto": "Curso Básico",
+    "formaPagamento": "boleto 3x",
+    "vendedora": "Lívia",
+    "parcelas": "3"
+  },
+  {
+    "nome": "Carla Dias Furtado",
+    "email": "",
+    "valor": "R$ 232,33",
+    "data": "10/09/2026",
+    "produto": "Mentoria",
+    "formaPagamento": "boleto 1/3",
+    "vendedora": "Lívia",
+    "parcelas": "3"
+  },
+  {
+    "nome": "Otávio Sampaio",
+    "email": "otavio.sampaio@example.com",
+    "valor": "R$ 374,25",
+    "data": "15/09/2026",
+    "produto": "Curso Avançado",
+    "formaPagamento": "1ª parcela boleto 4x",
+    "vendedora": "Marta",
+    "parcelas": "4"
+  },
+  {
+    "nome": "Murilo Antunes",
+    "email": "murilo.antunes@example.com",
+    "valor": "R$ 1.200,00",
+    "data": "24/09/2026",
+    "produto": "Curso Avançado",
+    "formaPagamento": "Pix",
+    "vendedora": "Lívia",
+    "parcelas": "",
+    "observacao": "REEMBOLSADO"
+  },
+  {
+    "nome": "Tomás Lacerda",
+    "email": "tomas.lacerda@example.com",
+    "valor": "R$ 499,00",
+    "data": "02/10/2026",
+    "produto": "Mentoria",
+    "formaPagamento": "entrada de 499 + 2 parcelas de 399",
+    "vendedora": "Marta",
+    "parcelas": "9"
+  },
+  {
+    "nome": "Breno Tavares",
+    "email": "breno.tavares@example.com",
+    "valor": "R$ 499,00",
+    "data": "05/10/2026",
+    "produto": "Curso Avançado",
+    "formaPagamento": "parcela 3 de 3",
+    "vendedora": "Marta",
+    "parcelas": "3"
+  },
+  {
+    "nome": "Lorena Couto",
+    "email": "lorena.couto@example.com",
+    "valor": "144,39",
+    "data": "05/10/2026",
+    "produto": "Curso Básico",
+    "formaPagamento": "boleto 2/3",
+    "vendedora": "Lívia",
+    "parcelas": "3"
+  },
+  {
+    "nome": "Carla Dias Furtado",
+    "email": "carla.furtado@example.com",
+    "valor": "R$ 232,33",
+    "data": "10/10/2026",
+    "produto": "Mentoria",
+    "formaPagamento": "boleto 2/3",
+    "vendedora": "Lívia",
+    "parcelas": "3"
+  },
+  {
+    "nome": "Olívia Nunes",
+    "email": "olivia.nunes@example.com",
+    "valor": "R$ 397,00",
+    "data": "12/10/2026",
+    "produto": "Curso Básico",
+    "formaPagamento": "plataforma",
+    "vendedora": "Marta",
+    "parcelas": ""
+  },
+  {
+    "nome": "Olívia Nunes",
+    "email": "olivia.nunes@example.com",
+    "valor": "R$ 397,00",
+    "data": "12/10/2026",
+    "produto": "Curso Básico",
+    "formaPagamento": "plataforma",
+    "vendedora": "Marta",
+    "parcelas": ""
+  },
+  {
+    "nome": "Heitor Valadares",
+    "email": "heitor.valadares@example.com",
+    "valor": "R$ 1.497",
+    "data": "14/10/2026",
+    "produto": "Curso Avançado",
+    "formaPagamento": "Pix",
+    "vendedora": "Lívia",
+    "parcelas": ""
+  },
+  {
+    "nome": "Isadora Valadares",
+    "email": "isadora.valadares@example.com",
+    "valor": "R$ 0,00",
+    "data": "14/10/2026",
+    "produto": "Curso Avançado",
+    "formaPagamento": "acesso extra, Heitor Valadares pagou",
+    "vendedora": "",
+    "parcelas": ""
+  },
+  {
+    "nome": "Otávio Sampaio",
+    "email": "otavio.sampaio@example.com",
+    "valor": "R$ 374,25",
+    "data": "15/10/2026",
+    "produto": "Curso Avançdo",
+    "formaPagamento": "2ª parcela",
+    "vendedora": "Marta",
+    "parcelas": "2"
+  },
+  {
+    "nome": "Renan Bastos",
+    "email": "renan.bastos@example.com",
+    "valor": "R$ 600,00",
+    "data": "20/10/2026",
+    "produto": "Mentoria",
+    "formaPagamento": "600 na plataforma, restante no pix",
+    "vendedora": "Lívia",
+    "parcelas": ""
+  },
+  {
+    "nome": "Renan Bastos",
+    "email": "renan.bastos@example.com",
+    "valor": "R$ 397,00",
+    "data": "22/10",
+    "produto": "Mentoria",
+    "formaPagamento": "pix (restante)",
+    "vendedora": "Lívia",
+    "parcelas": ""
+  },
+  {
+    "nome": "Tomás Lacerda",
+    "email": "tomas.lacerda@example.com",
+    "valor": "R$ 399,00",
+    "data": "02/11/2026",
+    "produto": "mentoria",
+    "formaPagamento": "parcela 1 de 2",
+    "vendedora": "Marta",
+    "parcelas": "2"
+  },
+  {
+    "nome": "Otávio Sampaio",
+    "email": "otavio.sampaio@example.com",
+    "valor": "R$ 374,25",
+    "data": "15/11/2026",
+    "produto": "Curso Avançado",
+    "formaPagamento": "parcela 3",
+    "vendedora": "Marta",
+    "parcelas": ""
+  }
+]
