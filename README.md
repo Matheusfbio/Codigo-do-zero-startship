@@ -26,7 +26,7 @@ cd caminho/para/parte-4
 **3. Execute o script**
 
 ```bash
-npm start
+npm run processar
 ```
 
 O script vai ler o arquivo `data/lancamentos.json`, processar os registros e salvar o resultado em `output/lancamentos_tratados.json`.
