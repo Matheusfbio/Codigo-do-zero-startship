@@ -1,4 +1,4 @@
-# Como executar o script
+- **Parte 1 — Python:** consulta avaliações de um curso e calcula a média ponderada, usando o número de respostas como peso. A chamada à API é simulada com `unittest.mock`; o arquivo de documentação também discute validação dos dados e cuidados com a requisição. Veja `test.py` e `DOC.md`. Um ponto a revisar: o código carrega variáveis de ambiente, mas o token continua definido diretamente no arquivo Python.
 
 ## Pré-requisitos
 
