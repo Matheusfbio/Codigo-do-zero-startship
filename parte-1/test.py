@@ -1,3 +1,4 @@
+import os
 from unittest.mock import MagicMock, patch
 
 import requests
@@ -5,8 +6,8 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-API_URL = "https://api.exemplo.com.br/v1/avaliacoes"
-API_TOKEN = "tk_live_a1b2c3d4e5f6"
+API_URL = os.getenv("API_URL", "")
+API_TOKEN = os.getenv("API_TOKEN", "")
 NOTA_MAXIMA = 10
 TOTAL_TURMAS = 4
 
