@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "processar": "node --watch src/self-index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "processar": "node --watch src/modules/index.js",
+    "test": "node --test --watch src/test/normalizer.test.js"
   },
   "keywords": [],
   "author": "",
